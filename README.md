@@ -51,10 +51,6 @@ A beautifully designed, fully responsive Notes App built with React, Tailwind CS
 
 - Confirmation modal before deleting all notes.
 
-### Dark Mode Support
-
-- Smooth color transitions.
-
 ### Framer Motion Animations
 
 - All modals and buttons have entry/exit animations.
