@@ -47,10 +47,6 @@ A beautifully designed, fully responsive Notes App built with React, Tailwind CS
 
 - Bring back any note from the Trash.
 
-### Delete All (Permanent Delete)
-
-- Confirmation modal before deleting all notes.
-
 ### Framer Motion Animations
 
 - All modals and buttons have entry/exit animations.
