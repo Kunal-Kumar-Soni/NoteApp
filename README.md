@@ -24,10 +24,6 @@ A beautifully designed, fully responsive Notes App built with React, Tailwind CS
 
 - Press and hold on any note to reveal more actions.
 
-### View Note in Modal
-
-- Click to open a full-screen scrollable modal to read the full note.
-
 ### Edit Notes
 
 - Edit any note using a modal.
