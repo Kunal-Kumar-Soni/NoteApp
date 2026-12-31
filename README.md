@@ -34,11 +34,6 @@ A beautifully designed, fully responsive Notes App built with React, Tailwind CS
 - Notes aren’t deleted immediately.
 - Can be restored later from the Trash.
 
-### Trash Bin View
-
-- See all trashed notes.
-- Restore or permanently delete them.
-
 ### Restore Notes
 
 - Bring back any note from the Trash.
