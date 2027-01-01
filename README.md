@@ -38,10 +38,6 @@ A beautifully designed, fully responsive Notes App built with React, Tailwind CS
 
 - Bring back any note from the Trash.
 
-### Framer Motion Animations
-
-- All modals and buttons have entry/exit animations.
-
 ---
 
 ## Folder Structure (Simplified)
